@@ -40,12 +40,43 @@ function closeLightbox() {
 }
 
 // ===== BOOKING FORM =====
-function submitBooking(e) {
+async function submitBooking(e) {
   e.preventDefault();
+  const form = document.getElementById('bookingForm');
+  const btn = document.getElementById('submitBtn');
   const success = document.getElementById('bookingSuccess');
-  success.style.display = 'block';
-  document.getElementById('bookingForm').reset();
-  setTimeout(() => success.style.display = 'none', 6000);
+  
+  btn.textContent = 'Sending...';
+  btn.disabled = true;
+  btn.style.opacity = '0.6';
+
+  try {
+    const formData = new FormData(form);
+    const response = await fetch('https://formsubmit.co/ajax/nolimits.autorepair@gmail.com', {
+      method: 'POST',
+      body: formData
+    });
+    const data = await response.json();
+    
+    if (data.success === 'true' || data.success === true || response.ok) {
+      success.textContent = '▸ Thank you! Your quote request has been sent. We\'ll get back to you within 24 hours.';
+      success.style.display = 'block';
+      form.reset();
+    } else {
+      success.textContent = '▸ Something went wrong. Please call us at (301) 257-2315 instead.';
+      success.style.background = 'rgba(230,57,70,0.15)';
+      success.style.display = 'block';
+    }
+  } catch (err) {
+    success.textContent = '▸ Something went wrong. Please call us at (301) 257-2315 instead.';
+    success.style.background = 'rgba(230,57,70,0.15)';
+    success.style.display = 'block';
+  }
+
+  btn.textContent = 'Submit Quote Request →';
+  btn.disabled = false;
+  btn.style.opacity = '1';
+  setTimeout(() => success.style.display = 'none', 8000);
 }
 
 // Set min date to today
