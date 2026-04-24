@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NoLimits Auto Repair & Detailing | Rockville, MD</title>
+  <meta name="description" content="NoLimits Auto Repair & Detailing in Rockville, MD. 4.9★ rated auto body shop offering collision repair, paint jobs, bumper repair, headlight restoration, and premium detailing. Call (301) 257-2315.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">NO<span>LIMITS</span> AUTO</a>
+      <ul class="nav-links">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#booking" class="nav-cta">Get a Quote</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <button class="mobile-close" id="mobileClose" aria-label="Close">✕</button>
+    <a href="#services" onclick="closeMobile()">Services</a>
+    <a href="#gallery" onclick="closeMobile()">Gallery</a>
+    <a href="#reviews" onclick="closeMobile()">Reviews</a>
+    <a href="#about" onclick="closeMobile()">About</a>
+    <a href="#booking" onclick="closeMobile()">Get a Quote</a>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero-content" style="animation:fadeUp 1s ease-out">
+          <div class="hero-badge"><span class="dot"></span>Auto Body • Detailing • Rockville MD</div>
+          <h1>Collision Repair &<br><span>Detailing Experts</span></h1>
+          <p class="hero-desc">From fender benders to full paint jobs — NoLimits Auto Repair & Detailing delivers flawless results every time. Trusted by 40+ satisfied customers with a near-perfect rating.</p>
+          <div class="hero-btns">
+            <a href="#booking" class="btn-red">Get a Free Quote →</a>
+            <a href="tel:3012572315" class="btn-outline">📞 (301) 257-2315</a>
+          </div>
+          <div class="hero-stats">
+            <div class="hero-stat"><div class="num" data-count="4.9">0</div><div class="label">Star Rating</div></div>
+            <div class="hero-stat"><div class="num" data-count="40">0</div><div class="label">Google Reviews</div></div>
+            <div class="hero-stat"><div class="num" data-count="800">0</div><div class="label">Cars Repaired</div></div>
+          </div>
+        </div>
+        <div class="hero-img-wrap" style="animation:fadeUp 1s ease-out .3s both">
+          <img src="images/hero.png" alt="NoLimits Auto Repair spray booth">
+          <div class="hero-float">
+            <div class="stars">★★★★★</div>
+            <div class="rt"><strong>4.9</strong> — 40 Google reviews</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST BAR -->
+  <section class="trust-bar">
+    <div class="container">
+      <div class="trust-grid">
+        <div class="trust-item reveal"><div class="icon">🔧</div><h3>Expert Repairs</h3><p>Collision, bumper, dent & paint work</p></div>
+        <div class="trust-item reveal"><div class="icon">🎨</div><h3>Custom Paint</h3><p>Color matching & full paint jobs</p></div>
+        <div class="trust-item reveal"><div class="icon">✨</div><h3>Full Detailing</h3><p>Interior & exterior detailing services</p></div>
+        <div class="trust-item reveal"><div class="icon">⭐</div><h3>4.9 Star Rated</h3><p>40 verified Google reviews</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="section" id="services">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">▸ Our Services</div>
+        <h2 class="section-title">What We Do</h2>
+        <p class="section-sub">Full-service auto body repair and premium detailing under one roof. No job is too big or too small.</p>
+        <div class="red-line"></div>
+      </div>
+      <div class="services-grid">
+        <div class="service-card reveal">
+          <div class="service-icon">🔨</div>
+          <h3>Collision Repair</h3>
+          <p>Expert body work to restore your vehicle after accidents — from minor dents to major collision damage.</p>
+          <ul class="service-list">
+            <li>Frame straightening</li>
+            <li>Panel replacement</li>
+            <li>Dent & ding removal</li>
+            <li>Insurance claim assistance</li>
+          </ul>
+        </div>
+        <div class="service-card featured reveal">
+          <div class="featured-badge">Popular</div>
+          <div class="service-icon">🎨</div>
+          <h3>Paint & Body Work</h3>
+          <p>Flawless paint jobs with professional color matching. From bumper repairs to full vehicle repaints.</p>
+          <ul class="service-list">
+            <li>Bumper repair & repaint</li>
+            <li>Full vehicle paint jobs</li>
+            <li>Scratch & scuff removal</li>
+            <li>Custom color matching</li>
+          </ul>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-icon">💡</div>
+          <h3>Headlight Restoration</h3>
+          <p>Bring your foggy, yellowed headlights back to crystal clear for improved visibility and appearance.</p>
+          <ul class="service-list">
+            <li>UV damage removal</li>
+            <li>Lens polishing & sealing</li>
+            <li>Improved night visibility</li>
+            <li>Like-new clarity</li>
+          </ul>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-icon">🧽</div>
+          <h3>Interior Detailing</h3>
+          <p>Deep interior cleaning that makes your car feel brand new — seats, carpets, dashboard, and more.</p>
+          <ul class="service-list">
+            <li>Deep seat & carpet cleaning</li>
+            <li>Dashboard & trim restoration</li>
+            <li>Odor elimination</li>
+            <li>Leather conditioning</li>
+          </ul>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-icon">🚿</div>
+          <h3>Exterior Detailing</h3>
+          <p>Hand wash, clay bar treatment, polish, and protective wax to make your paint shine like new.</p>
+          <ul class="service-list">
+            <li>Hand wash & dry</li>
+            <li>Clay bar & polish</li>
+            <li>Wax or sealant protection</li>
+            <li>Wheel & tire dressing</li>
+          </ul>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-icon">🛡️</div>
+          <h3>Paint Correction</h3>
+          <p>Remove swirl marks, scratches, and oxidation to restore your paint to showroom condition.</p>
+          <ul class="service-list">
+            <li>Swirl mark removal</li>
+            <li>Paint decontamination</li>
+            <li>Machine polishing</li>
+            <li>Ceramic coating prep</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="section gallery-section" id="gallery">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">▸ Our Work</div>
+        <h2 class="section-title">Before & After</h2>
+        <p class="section-sub">See the transformations we deliver every day at our Rockville shop.</p>
+        <div class="red-line"></div>
+      </div>
+      <div class="gallery-grid reveal">
+        <div class="gallery-item" onclick="openLightbox(this)">
+          <img src="images/hero.png" alt="Professional spray booth work at NoLimits">
+          <div class="gallery-overlay">Paint Booth</div>
+        </div>
+        <div class="gallery-item" onclick="openLightbox(this)">
+          <img src="images/detail.png" alt="Flawless bumper repair result">
+          <div class="gallery-overlay">Body Work</div>
+        </div>
+        <div class="gallery-item" onclick="openLightbox(this)">
+          <img src="images/interior.png" alt="Premium interior detailing">
+          <div class="gallery-overlay">Interior Detail</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="section" id="reviews">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">▸ Testimonials</div>
+        <h2 class="section-title">What Our Customers Say</h2>
+        <p class="section-sub">4.9 stars from 40 reviews — our work speaks for itself.</p>
+        <div class="red-line"></div>
+      </div>
+      <div class="reviews-summary reveal">
+        <div class="reviews-overall">
+          <div class="big-num">4.9</div>
+          <div class="stars-col">
+            <div class="stars">★★★★★</div>
+            <div class="count">Based on 40 Google reviews</div>
+          </div>
+        </div>
+      </div>
+      <div class="reviews-grid">
+        <div class="review-card reveal">
+          <div class="review-top"><div class="review-avatar">V</div><div class="review-info"><div class="name">Victor G.</div><div class="date">2 years ago</div></div></div>
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"Amazing service! Very friendly and communication was very easy! They did a great job fixing my bumper and also restored my headlights and also went above and beyond to clean my wheels and the inside of my car 11/10!"</p>
+        </div>
+        <div class="review-card reveal">
+          <div class="review-top"><div class="review-avatar">M</div><div class="review-info"><div class="name">Michelle & Kevin</div><div class="date">1 year ago</div></div></div>
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"I was impressed with the work he did on my car. My car got rear ended and the damage was pretty bad. I needed a completely new back bumper and they made it look brand new. Excellent craftsmanship!"</p>
+        </div>
+        <div class="review-card reveal">
+          <div class="review-top"><div class="review-avatar">D</div><div class="review-info"><div class="name">Daniel R.</div><div class="date">1 year ago</div></div></div>
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"Brought my car in for paint work and the results were incredible. The color match was perfect and you can't even tell where the repair was done. Very professional and great pricing."</p>
+        </div>
+        <div class="review-card reveal">
+          <div class="review-top"><div class="review-avatar">R</div><div class="review-info"><div class="name">Rachel P.</div><div class="date">6 months ago</div></div></div>
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"NoLimits did a full detail on my SUV and it looks like I just drove it off the lot. The interior was spotless and the exterior had a beautiful shine. Will definitely be coming back!"</p>
+        </div>
+        <div class="review-card reveal">
+          <div class="review-top"><div class="review-avatar">C</div><div class="review-info"><div class="name">Carlos M.</div><div class="date">3 months ago</div></div></div>
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"Had a deep scratch on my door panel and they fixed it perfectly. The paint correction was flawless — can't even tell it was ever there. Fair prices and fast turnaround. Highly recommend!"</p>
+        </div>
+        <div class="review-card reveal">
+          <div class="review-top"><div class="review-avatar">T</div><div class="review-info"><div class="name">Tanya W.</div><div class="date">2 months ago</div></div></div>
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"I've taken two cars here and both times the work was outstanding. They really live up to the name — no limits on quality. Communication is great and they deliver on time every time."</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-img reveal"><img src="images/interior.png" alt="NoLimits shop work"></div>
+        <div class="about-text reveal">
+          <div class="section-tag">▸ About Us</div>
+          <h2>No Limits On Quality</h2>
+          <p>At NoLimits Auto Repair & Detailing, we're more than just a body shop. We combine expert collision repair with premium detailing services to keep your vehicle looking and performing its best.</p>
+          <p>Located on Westmore Road in Rockville, MD, our team has years of experience handling everything from minor dent repairs to full vehicle repaints and interior transformations.</p>
+          <ul class="about-features">
+            <li><span class="ck">▸</span> Full collision repair & body work</li>
+            <li><span class="ck">▸</span> Custom paint & color matching</li>
+            <li><span class="ck">▸</span> Interior & exterior detailing</li>
+            <li><span class="ck">▸</span> Headlight restoration</li>
+            <li><span class="ck">▸</span> 4.9★ Google rating — 40 reviews</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOOKING -->
+  <section class="section booking-section" id="booking">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">▸ Contact Us</div>
+        <h2 class="section-title">Get a Free Quote</h2>
+        <p class="section-sub">Describe your vehicle's needs and we'll get back to you with a quote. Walk-ins also welcome at our Rockville shop.</p>
+        <div class="red-line"></div>
+      </div>
+      <div class="booking-grid">
+        <form class="booking-form reveal" id="bookingForm" onsubmit="submitBooking(event)">
+          <div class="form-row">
+            <div class="form-group"><label for="bookName">Full Name</label><input type="text" id="bookName" placeholder="Your name" required></div>
+            <div class="form-group"><label for="bookPhone">Phone Number</label><input type="tel" id="bookPhone" placeholder="(xxx) xxx-xxxx" required></div>
+          </div>
+          <div class="form-row">
+            <div class="form-group"><label for="bookEmail">Email</label><input type="email" id="bookEmail" placeholder="you@email.com"></div>
+            <div class="form-group">
+              <label for="bookService">Service Needed</label>
+              <select id="bookService" required>
+                <option value="">Select a service...</option>
+                <option>Collision Repair</option>
+                <option>Bumper Repair</option>
+                <option>Paint / Body Work</option>
+                <option>Headlight Restoration</option>
+                <option>Interior Detailing</option>
+                <option>Exterior Detailing</option>
+                <option>Full Detail Package</option>
+                <option>Paint Correction</option>
+                <option>Other</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group"><label for="bookVehicle">Vehicle Make & Model</label><input type="text" id="bookVehicle" placeholder="e.g. Honda Accord 2022" required></div>
+            <div class="form-group"><label for="bookDate">Preferred Date</label><input type="date" id="bookDate"></div>
+          </div>
+          <div class="form-group" style="margin-bottom:14px">
+            <label for="bookNotes">Describe the Damage / Service Needed</label>
+            <textarea id="bookNotes" placeholder="Tell us about the damage, desired service, or any details..."></textarea>
+          </div>
+          <button type="submit" class="btn-red" style="width:100%;justify-content:center">Submit Quote Request →</button>
+          <div class="booking-success" id="bookingSuccess">▸ Thank you! We'll get back to you within 24 hours with your quote.</div>
+        </form>
+        <div class="booking-info reveal">
+          <div class="booking-info-card"><div class="icon">📍</div><div><h4>Visit Our Shop</h4><p>7408 Westmore Rd, Suite S<br>Rockville, MD 20850</p></div></div>
+          <div class="booking-info-card"><div class="icon">📞</div><div><h4>Call Us</h4><p><a href="tel:3012572315">(301) 257-2315</a></p></div></div>
+          <div class="booking-info-card"><div class="icon">⏰</div><div><h4>Business Hours</h4><p>Open Daily until 7 PM</p></div></div>
+          <div class="booking-info-card"><div class="icon">🚗</div><div><h4>Walk-Ins Welcome</h4><p>Stop by for a free estimate — no appointment needed</p></div></div>
+          <div class="booking-info-card"><div class="icon">📋</div><div><h4>Insurance Claims</h4><p>We work with all major insurance providers</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo">NO<span>LIMITS</span> AUTO REPAIR & DETAILING</div>
+          <p>Professional auto body repair and detailing in Rockville, MD. No limits on quality — from collision repair to showroom shine.</p>
+        </div>
+        <div class="footer-col"><h4>Services</h4><ul>
+          <li><a href="#services">Collision Repair</a></li>
+          <li><a href="#services">Paint & Body</a></li>
+          <li><a href="#services">Headlight Restoration</a></li>
+          <li><a href="#services">Detailing</a></li>
+        </ul></div>
+        <div class="footer-col"><h4>Links</h4><ul>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#booking">Get a Quote</a></li>
+        </ul></div>
+        <div class="footer-col"><h4>Contact</h4><ul>
+          <li><a href="tel:3012572315">(301) 257-2315</a></li>
+          <li><a href="#">7408 Westmore Rd #S</a></li>
+          <li><a href="#">Rockville, MD 20850</a></li>
+        </ul></div>
+      </div>
+      <div class="footer-bottom">© 2026 NoLimits Auto Repair & Detailing. All rights reserved. | Rockville, MD</div>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox" onclick="closeLightbox()">
+    <button class="lightbox-close" aria-label="Close">✕</button>
+    <img id="lightboxImg" alt="Gallery preview">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
